@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wrestling for Kids & Teens in Aluva | Book a Free Trial</title>
+<meta name="description" content="A sport that builds strength and confidence. Wrestling classes for ages 5+ in Aluva with certified coaches. Three weekly sessions. First class free." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --chalk:#faf9f4;--pine:#143b2d;--pine2:#0f2e23;--sage:#e7eee5;--lime:#d5f06b;
+    --ink:#15251e;--muted:#5d6b62;--line:rgba(20,59,45,.16);
+    --disp:'Outfit',sans-serif;--body:'DM Sans',sans-serif;--mono:'DM Mono',monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--chalk);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;width:100%;height:100%;object-fit:cover}
+  .wrap{width:min(1220px,calc(100% - 48px));margin-inline:auto}
+  .mono{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+  .pill{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:var(--pine2);padding:8px 14px;border-radius:100px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+
+  header.nav{height:72px;position:sticky;top:0;z-index:70;background:rgba(250,249,244,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  header.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .logo{display:flex;align-items:center;gap:11px;font-family:var(--disp);font-weight:800;font-size:20px;letter-spacing:-.03em}
+  .logo i{width:32px;height:32px;border-radius:11px;background:var(--pine);color:var(--lime);display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-style:normal;letter-spacing:0}
+  .links{display:flex;gap:30px;align-items:center}
+  .links a{font-size:14px;font-weight:500;color:#42564a;transition:color .2s}
+  .links a:hover{color:var(--pine)}
+  .cta{pill;display:inline-flex;align-items:center;background:var(--pine);color:#fff;border-radius:100px;padding:13px 22px;font-size:14px;font-weight:600;transition:transform .2s,background .2s}
+  .cta:hover{transform:translateY(-2px);background:#0b241b}
+  @media(max-width:860px){.links{display:none}.wrap{width:calc(100% - 36px)}}
+
+  .hero{padding:68px 0 30px}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(50px,6.4vw,88px);line-height:.95;letter-spacing:-.055em;margin:22px 0 0}
+  .hero h1 span{color:var(--pine);display:block}
+  .hero h1 u{text-decoration-color:var(--lime);text-decoration-thickness:10px;text-underline-offset:2px}
+  .hero p{font-size:18px;line-height:1.6;color:#435349;max-width:44ch;margin:26px 0 30px}
+  .actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:16px;background:var(--pine);color:#fff;border-radius:100px;padding:16px 25px;font-weight:600;font-size:15px;transition:transform .2s,background .2s}
+  .btn:hover{transform:translateY(-2px);background:#0b241b}
+  .quiet{font-size:14px;font-weight:600;border-bottom:1px solid var(--ink);padding-bottom:3px}
+  .quiet:hover{color:var(--pine)}
+  .hero-media{position:relative}
+  .hero-media .frame{border-radius:28px 28px 120px 28px;overflow:hidden;aspect-ratio:4/4.4}
+  .badge{position:absolute;left:-28px;bottom:36px;background:var(--lime);border-radius:18px;padding:18px 22px;box-shadow:0 18px 40px rgba(20,59,45,.14)}
+  .badge b{display:block;font-family:var(--disp);font-size:30px;line-height:1;letter-spacing:-.04em}
+  .badge span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero{padding-top:42px}.hero-media .frame{border-radius:24px 24px 80px 24px}.badge{left:14px}.hero h1{font-size:clamp(46px,12vw,72px)}}
+
+  .trust{background:var(--sage);border-radius:24px;padding:26px 34px;margin:48px auto 0}
+  .trust .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .trust div{display:flex;align-items:center;gap:11px;font-size:14px;font-weight:600;color:var(--pine)}
+  .trust i{width:22px;height:22px;border-radius:50%;background:var(--pine);color:var(--lime);display:grid;place-items:center;font-style:normal;font-size:12px}
+
+  section{padding:110px 0}
+  h2.sec{font-family:var(--disp);font-weight:800;font-size:clamp(38px,5vw,68px);line-height:.98;letter-spacing:-.05em;margin:0 0 18px;max-width:18ch}
+  .sub{color:var(--muted);max-width:52ch;font-size:16px;line-height:1.65;margin:0 0 46px}
+
+  .why{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+  .tile{background:var(--sage);border-radius:22px;padding:32px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
+  .tile.photo{padding:0;overflow:hidden;position:relative;min-height:420px}
+  .tile.photo img{transition:transform .6s}
+  .tile.photo:hover img{transform:scale(1.05)}
+  .tile.photo .cap{position:absolute;left:18px;bottom:18px;background:var(--chalk);border-radius:100px;padding:9px 15px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+  .tile h3{font-family:var(--disp);font-size:clamp(24px,2.6vw,34px);letter-spacing:-.035em;line-height:1.05;margin:0 0 10px}
+  .tile p{color:#4b5c51;margin:0;line-height:1.55;font-size:15px;max-width:34ch}
+  .tile .idx{font-family:var(--mono);font-size:11px;color:var(--pine);opacity:1}
+  .tile.tint .idx{color:#1f3a12}
+  .tile.tint{background:var(--lime)}
+  .tile.dark{background:var(--pine);color:#fff}
+  .tile.dark p{color:#c5d6cb}
+  .tile.dark .idx{color:#9fc9b3}
+  @media(max-width:860px){.why{grid-template-columns:1fr}.tile.photo{min-height:300px}}
+
+  .coaches{background:var(--sage);border-radius:32px}
+  .coachgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .card{background:var(--chalk);border-radius:22px;overflow:hidden}
+  .card .img{aspect-ratio:4/3.6;overflow:hidden}
+  .card .img img{transition:transform .5s}
+  .card:hover .img img{transform:scale(1.04)}
+  .card .body{padding:26px}
+  .card h3{font-family:var(--disp);font-size:30px;letter-spacing:-.04em;margin:10px 0 6px}
+  .card p{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 16px}
+  .tag{display:inline-block;background:var(--sage);border-radius:100px;padding:7px 12px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--pine)}
+  .tag.lime{background:var(--lime)}
+  @media(max-width:760px){.coachgrid{grid-template-columns:1fr}}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:step}
+  .step{border-top:3px solid var(--pine);padding:22px 4px 0}
+  .step .n{font-family:var(--disp);font-size:56px;font-weight:800;letter-spacing:-.06em;line-height:1;color:transparent;-webkit-text-stroke:2px var(--pine)}
+  .step h3{font-family:var(--disp);font-size:20px;letter-spacing:-.03em;margin:16px 0 8px}
+  .step p{font-size:14px;line-height:1.55;color:var(--muted);margin:0}
+  @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+
+  .gallery{columns:3;column-gap:14px}
+  .gallery figure{margin:0 0 14px;break-inside:avoid;border-radius:14px;overflow:hidden;position:relative}
+  .gallery img{height:auto;transition:transform .5s}
+  .gallery figure:hover img{transform:scale(1.04)}
+  .gallery figcaption{position:absolute;left:10px;bottom:10px;background:rgba(250,249,244,.92);border-radius:100px;padding:6px 10px;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+  @media(max-width:760px){.gallery{columns:2}}
+
+  .schedule{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+  .sched-card{background:var(--pine);color:#fff;border-radius:26px;padding:38px}
+  .sched-card h3{font-family:var(--disp);font-size:38px;letter-spacing:-.04em;margin:14px 0 26px}
+  .srow{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:18px 0;border-top:1px solid rgba(255,255,255,.18)}
+  .srow b{font-family:var(--disp);font-size:24px;letter-spacing:-.03em}
+  .srow span{font-family:var(--mono);font-size:12px;color:var(--lime)}
+  .sched-card .btn{margin-top:28px;background:var(--lime);color:var(--pine2)}
+  .sched-card .btn:hover{background:#c7e657}
+  .where p{color:var(--muted);line-height:1.7;max-width:44ch}
+  .where .map{height:260px;border-radius:20px;overflow:hidden;margin-top:24px;filter:saturate(.65)}
+  .where iframe{width:100%;height:100%;border:0}
+  @media(max-width:860px){.schedule{grid-template-columns:1fr}}
+
+  .faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}
+  details{background:#fff;border-radius:16px;margin-bottom:12px;padding:0 22px}
+  summary{cursor:pointer;list-style:none;padding:22px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--pine);font-family:var(--mono)}
+  details[open] summary::after{content:"−"}
+  details p{margin:0;padding-bottom:22px;color:var(--muted);line-height:1.6;font-size:15px}
+  @media(max-width:800px){.faqgrid{grid-template-columns:1fr;gap:24px}}
+
+  .join{background:var(--lime);border-radius:34px;padding:90px 0;text-align:center}
+  .join h2{font-family:var(--disp);font-size:clamp(44px,7vw,92px);font-weight:800;letter-spacing:-.06em;line-height:.94;margin:18px 0 14px}
+  .join p{color:#3c4a26;max-width:46ch;margin:0 auto 30px;line-height:1.6}
+  .join .btn{background:var(--pine)}
+  footer{padding:44px 0}
+  .foot{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:center;color:var(--muted)}
+  .foot a:hover{color:var(--pine)}
+
+  .reveal{opacity:1}
+  @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+  .reveal.in{animation:rise .7s cubic-bezier(.16,1,.3,1) both}
+  @media(prefers-reduced-motion:reduce){.reveal.in{animation:none}html{scroll-behavior:auto}*{transition:none!important}}
+  .skip{position:absolute;left:-9999px;top:8px;z-index:200;background:#171714;color:#fff;padding:12px 18px;font-family:var(--mono);font-size:12px}
+  .skip:focus{left:12px}
+</style>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#faf9f4">
+  <meta name="author" content="Aluva Wrestling Academy">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  
+  <link rel="canonical" href="https://aluvawrestlingacademy.netlify.app/">
+  <link rel="alternate" hreflang="en" href="https://aluvawrestlingacademy.netlify.app/">
+  <link rel="alternate" hreflang="en-IN" href="https://aluvawrestlingacademy.netlify.app/">
+  <link rel="alternate" hreflang="x-default" href="https://aluvawrestlingacademy.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aluva Wrestling Academy">
+  <meta property="og:title" content="Wrestling for Kids & Teens in Aluva | Book a Free Trial">
+  <meta property="og:description" content="A sport that builds strength and confidence. Wrestling classes for ages 5+ in Aluva with certified coaches. Three weekly sessions. First class free.">
+  <meta property="og:url" content="https://aluvawrestlingacademy.netlify.app/">
+  <meta property="og:image" content="https://aluvawrestlingacademy.netlify.app/images/teens_wrestling_1775067178799.png">
+  <meta property="og:image:alt" content="Teen wrestlers training at Aluva Wrestling Academy">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wrestling for Kids & Teens in Aluva | Book a Free Trial">
+  <meta name="twitter:description" content="A sport that builds strength and confidence. Wrestling classes for ages 5+ in Aluva with certified coaches. Three weekly sessions. First class free.">
+  <meta name="twitter:image" content="https://aluvawrestlingacademy.netlify.app/images/teens_wrestling_1775067178799.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsClub",
+  "name": "Aluva Wrestling Academy",
+  "description": "Wrestling training for kids and teens in Aluva, Kerala, coached by SAI-certified champions.",
+  "url": "https://aluvawrestlingacademy.netlify.app/",
+  "telephone": [
+    "+91 98472 82581",
+    "+91 70122 96567"
+  ],
+  "image": "https://aluvawrestlingacademy.netlify.app/images/logo.png",
+  "logo": "https://aluvawrestlingacademy.netlify.app/images/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2681, SH 16, near Vidhyavinodhini Library, Cochin Bank Junction, Ashokapuram, Erumathala West",
+    "addressLocality": "Aluva",
+    "addressRegion": "Kerala",
+    "postalCode": "683101",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 10.0886574,
+    "longitude": 76.3611762
+  },
+  "sameAs": [
+    "https://www.instagram.com/aluva_wrestling_academy/"
+  ],
+  "areaServed": "Aluva, Kerala, India"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do beginners need any experience?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Most athletes start with no mat time at all. We teach the fundamentals in the first class and build from there."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What age can kids join?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "From five years old. Athletes are grouped by age and size so training stays safe and appropriate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we try one class before committing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The first class is free. Come in, meet the coaches and watch a session before you decide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is wrestling safe for young kids?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When coached properly, yes. Technique and behaviour come first, rounds are controlled, and partners are matched carefully."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><i>AW</i> Aluva Wrestling Academy</a>
+  <nav class="links"><a href="#why">Why wrestling</a><a href="#coaches">Coaches</a><a href="#wins">Gallery</a><a href="#schedule">Schedule</a></nav>
+  <a class="cta" href="https://wa.me/919847282581?text=Hi,%20I%20want%20to%20book%20a%20free%20trial%20class%20for%20wrestling.">Book a free trial</a>
+</div></header>
+
+<main id="main">
+  <header class="hero" id="top"><div class="wrap">
+  <div class="hero-grid">
+    <div class="reveal">
+      <span class="pill">Summer camp · 1 Apr — 30 May</span>
+      <h1>Strong body.<span>Steady mind.</span></h1>
+      <p>Wrestling for kids and teens in Aluva. Real coaching, real mats, and a first class on us. No experience needed.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/919847282581?text=Hi,%20I%20want%20to%20book%20a%20free%20trial%20class%20for%20wrestling.">Book a free trial <span>↗</span></a>
+        <a class="quiet" href="#schedule">See training times</a>
+      </div>
+    </div>
+    <div class="hero-media reveal">
+      <div class="frame"><img fetchpriority="high" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/teens_wrestling_1775067178799.png" alt="Teens wrestling at Aluva Wrestling Academy" /></div>
+      <div class="badge"><b>5+</b><span>years and up</span></div>
+    </div>
+  </div>
+  <div class="trust reveal">
+    <div><i>✓</i> SAI-certified coaches</div>
+    <div><i>✓</i> Beginners welcome</div>
+    <div><i>✓</i> Three sessions a week</div>
+    <div><i>✓</i> Aluva, Kerala</div>
+  </div>
+</div></header>
+
+<section id="why"><div class="wrap">
+  <h2 class="sec reveal">Something they carry off the mat.</h2>
+  <p class="sub reveal">Parents come for the exercise. They stay for the confidence, the discipline and the way their kids start carrying themselves.</p>
+  <div class="why">
+    <div class="tile reveal"><div><span class="idx">01 / The training</span><h3>Real wrestling, from day one.</h3></div><p>Not a fitness class in wrestling clothes. Stance, movement, takedowns and controlled live rounds, coached by people who have competed themselves.</p></div>
+    <div class="tile photo reveal"><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win-7.jpg" alt="Academy athlete with a wrestling medal" /><span class="cap">Medals earned, not ordered</span></div>
+    <div class="tile tint reveal"><div><span class="idx">02 / The people</span><h3>Champions who teach.</h3></div><p>University champions and gold medalists. They know what winning takes because they have done it.</p></div>
+    <div class="tile dark reveal"><div><span class="idx">03 / The standard</span><h3>Safe, structured, serious.</h3></div><p>Progressive training, matched partners and a coach on the mat for every round.</p></div>
+  </div>
+</div></section>
+
+<section class="coaches" id="coaches"><div class="wrap">
+  <h2 class="sec reveal">Meet the coaches.</h2>
+  <p class="sub reveal">Two very different backgrounds, one standard on the mat. Both qualified, both competition-tested.</p>
+  <div class="coachgrid">
+    <article class="card reveal">
+      <div class="img"><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/malik.jpg" alt="Coach Malik Dinar" /></div>
+      <div class="body"><span class="tag lime">SAI certified · Head coach</span><h3>Malik Dinar</h3><p>Multiple golds in judo, wrestling and grappling. University-level competitor who teaches the details that decide matches.</p><span class="tag">Wrestling</span> <span class="tag">Judo</span> <span class="tag">Grappling</span></div>
+    </article>
+    <article class="card reveal">
+      <div class="img"><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/prashob.jpg" alt="Coach Prashob PC" /></div>
+      <div class="body"><span class="tag lime">Taekwondo · PT teacher</span><h3>Prashob PC</h3><p>Competition experience in taekwondo and a professional PT background. Builds strength and resilience that last through a season.</p><span class="tag">Taekwondo</span> <span class="tag">Strength</span> <span class="tag">Conditioning</span></div>
+    </article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="sec reveal">The first thirty days.</h2>
+  <p class="sub reveal">There is a path here, and it starts the same way for everyone. No experience required.</p>
+  <div class="steps reveal">
+    <div class="step"><span class="n">01</span><h3>Get grounded</h3><p>Stance, movement and balance. The basics that everything else stands on.</p></div>
+    <div class="step"><span class="n">02</span><h3>Learn to finish</h3><p>Takedowns and pinning, drilled slowly then tested with a partner.</p></div>
+    <div class="step"><span class="n">03</span><h3>Start wrestling</h3><p>Controlled live rounds with a coach on the mat. This is where it clicks.</p></div>
+    <div class="step"><span class="n">04</span><h3>Build the engine</h3><p>Strength and conditioning built for wrestlers, not generic gym circuits.</p></div>
+  </div>
+</div></section>
+
+<section id="wins" style="padding-top:20px"><div class="wrap">
+  <h2 class="sec reveal">Life at the academy.</h2>
+  <p class="sub reveal">A look at the mats, the medals and the people who show up every week.</p>
+  <div class="gallery reveal">
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win%20(1).webp" alt="Gold medal" /><figcaption>Gold</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win%20(2).webp" alt="Medal detail" /><figcaption>Details</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win%20(4).webp" alt="Coach on the mat" /><figcaption>On the mat</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win%20(5).webp" alt="Training session" /><figcaption>Training</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win-8.jpg" alt="Competition" /><figcaption>Competition</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win-9.jpg" alt="Athletes with medals" /><figcaption>Wins</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win-10.jpg" alt="Wrestlers training" /><figcaption>Live rounds</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/win-11.jpg" alt="Academy squad" /><figcaption>The squad</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="https://aluvawrestlingacademy.netlify.app/images/teens_wrestling_1775067178799.png" alt="Teens training" /><figcaption>Every week</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="schedule"><div class="wrap schedule">
+  <div class="sched-card reveal">
+    <span class="mono" style="color:var(--lime)">Weekly sessions · 7:15 — 8:45 PM</span>
+    <h3>Three nights on the mat.</h3>
+    <div class="srow"><b>Wednesday</b><span>7:15 — 8:45 PM</span></div>
+    <div class="srow"><b>Saturday</b><span>7:15 — 8:45 PM</span></div>
+    <div class="srow"><b>Sunday</b><span>7:15 — 8:45 PM</span></div>
+    <a class="btn" href="https://wa.me/919847282581?text=Hi,%20I%20want%20to%20book%20a%20free%20trial%20class%20for%20wrestling.">Book your free class <span>↗</span></a>
+  </div>
+  <div class="where reveal">
+    <h2 class="sec">Find us in Aluva.</h2>
+    <p>2681, SH 16, near Vidhyavinodhini Library, Cochin Bank Junction, Ashokapuram, Erumathala West, Aluva, Kerala 683101. Summer camp runs 1 April to 30 May, and places are limited.</p>
+    <p class="mono"><a href="tel:+919847282581">98472 82581</a> &nbsp;·&nbsp; <a href="tel:+917012296567">70122 96567</a></p>
+    <div class="map"><iframe title="Map to the academy" src="https://www.openstreetmap.org/export/embed.html?bbox=76.3512%2C10.0787%2C76.3712%2C10.0987&layer=mapnik&marker=10.0886574%2C76.3611762" loading="lazy"></iframe></div>
+  </div>
+</div></section>
+
+<section id="faq" style="padding-top:20px"><div class="wrap faqgrid">
+  <div class="reveal"><h2 class="sec">Questions parents ask.</h2><p class="sub">Straight answers. If yours is not here, message us on WhatsApp.</p><a class="quiet" href="https://wa.me/919847282581">Ask a question</a></div>
+  <div class="reveal">
+    <details open><summary>Does my child need any experience?</summary><p>No. Most start with none. We teach the basics first and build up at a pace that keeps them learning and safe.</p></details>
+    <details><summary>What age can they start?</summary><p>From five years old. Groups are organised by age and size so training fits the athlete.</p></details>
+    <details><summary>Can we watch a class before joining?</summary><p>Yes. Your first class is free. Come in, meet the coaches and see a session before you decide.</p></details>
+    <details><summary>Is wrestling safe for young kids?</summary><p>Yes, when it is coached properly. Technique and behaviour come first, rounds are controlled, and partners are matched carefully.</p></details>
+  </div>
+</div></section>
+
+</main>
+<div class="join" style="margin:20px 24px 0"><div class="wrap reveal">
+  <span class="pill">First class free</span>
+  <h2>Come see for yourself.</h2>
+  <p>One class is all it takes to know if this is for them. Bring them to the mat in Aluva.</p>
+  <a class="btn" href="https://wa.me/919847282581?text=Hi,%20I%20want%20to%20book%20a%20free%20trial%20class%20for%20wrestling.">Book a free trial <span>↗</span></a>
+</div></div>
+<footer><div class="wrap foot"><span class="mono">© 2026 Aluva Wrestling Academy</span><span class="mono"><a href="tel:+919847282581">98472 82581</a> · <a href="tel:+917012296567">70122 96567</a></span><span class="mono"><a href="https://www.instagram.com/aluva_wrestling_academy/">Instagram ↗</a></span></div></footer>
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
